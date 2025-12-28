@@ -1,7 +1,7 @@
 {
   "configVersion": 1,
-  "timestamp": 1766941702334,
-  "index": "/<ghibli-pwa>/index.html",
+  "timestamp": 1766941994005,
+  "index": "/ghibli-pwa/index.html",
   "assetGroups": [
     {
       "name": "app",
@@ -11,19 +11,19 @@
         "ignoreVary": true
       },
       "urls": [
-        "/<ghibli-pwa>/chunk-3526WXYC.js",
-        "/<ghibli-pwa>/chunk-P6KH62FR.js",
-        "/<ghibli-pwa>/chunk-SYJBRUZI.js",
-        "/<ghibli-pwa>/chunk-TPSHWTK3.js",
-        "/<ghibli-pwa>/chunk-XAZLOLJU.js",
-        "/<ghibli-pwa>/chunk-XV3EKYM5.js",
-        "/<ghibli-pwa>/chunk-Y6F7GPPS.js",
-        "/<ghibli-pwa>/favicon.ico",
-        "/<ghibli-pwa>/index.html",
-        "/<ghibli-pwa>/main-KTHHFDH5.js",
-        "/<ghibli-pwa>/manifest.webmanifest",
-        "/<ghibli-pwa>/polyfills-FFHMD2TL.js",
-        "/<ghibli-pwa>/styles-RSAQMOR5.css"
+        "/ghibli-pwa/chunk-3526WXYC.js",
+        "/ghibli-pwa/chunk-P6KH62FR.js",
+        "/ghibli-pwa/chunk-SYJBRUZI.js",
+        "/ghibli-pwa/chunk-TPSHWTK3.js",
+        "/ghibli-pwa/chunk-XAZLOLJU.js",
+        "/ghibli-pwa/chunk-XV3EKYM5.js",
+        "/ghibli-pwa/chunk-Y6F7GPPS.js",
+        "/ghibli-pwa/favicon.ico",
+        "/ghibli-pwa/index.html",
+        "/ghibli-pwa/main-KTHHFDH5.js",
+        "/ghibli-pwa/manifest.webmanifest",
+        "/ghibli-pwa/polyfills-FFHMD2TL.js",
+        "/ghibli-pwa/styles-RSAQMOR5.css"
       ],
       "patterns": []
     },
@@ -35,41 +35,41 @@
         "ignoreVary": true
       },
       "urls": [
-        "/<ghibli-pwa>/assets/icons/icon-128x128.png",
-        "/<ghibli-pwa>/assets/icons/icon-144x144.png",
-        "/<ghibli-pwa>/assets/icons/icon-152x152.png",
-        "/<ghibli-pwa>/assets/icons/icon-192x192.png",
-        "/<ghibli-pwa>/assets/icons/icon-384x384.png",
-        "/<ghibli-pwa>/assets/icons/icon-512x512.png",
-        "/<ghibli-pwa>/assets/icons/icon-72x72.png",
-        "/<ghibli-pwa>/assets/icons/icon-96x96.png"
+        "/ghibli-pwa/assets/icons/icon-128x128.png",
+        "/ghibli-pwa/assets/icons/icon-144x144.png",
+        "/ghibli-pwa/assets/icons/icon-152x152.png",
+        "/ghibli-pwa/assets/icons/icon-192x192.png",
+        "/ghibli-pwa/assets/icons/icon-384x384.png",
+        "/ghibli-pwa/assets/icons/icon-512x512.png",
+        "/ghibli-pwa/assets/icons/icon-72x72.png",
+        "/ghibli-pwa/assets/icons/icon-96x96.png"
       ],
       "patterns": []
     }
   ],
   "dataGroups": [],
   "hashTable": {
-    "/<ghibli-pwa>/assets/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
-    "/<ghibli-pwa>/assets/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
-    "/<ghibli-pwa>/assets/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
-    "/<ghibli-pwa>/assets/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
-    "/<ghibli-pwa>/assets/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
-    "/<ghibli-pwa>/assets/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
-    "/<ghibli-pwa>/assets/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
-    "/<ghibli-pwa>/assets/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
-    "/<ghibli-pwa>/chunk-3526WXYC.js": "8b7cd042b6ebeacd036372cdd304a2e371c2f296",
-    "/<ghibli-pwa>/chunk-P6KH62FR.js": "f70cd2cdc893450c5f4504db081bce8353a91d82",
-    "/<ghibli-pwa>/chunk-SYJBRUZI.js": "3f93decdad7b583a8a2f6e27940566fa92338959",
-    "/<ghibli-pwa>/chunk-TPSHWTK3.js": "27ce6727bcd0b1a7df856121eb68cca02514987b",
-    "/<ghibli-pwa>/chunk-XAZLOLJU.js": "b74f9f7c9c89d3e0833edcdc0bc0106497008129",
-    "/<ghibli-pwa>/chunk-XV3EKYM5.js": "0870908ba6e9e149f29fbe3f67bc4e5fdb0cdcf6",
-    "/<ghibli-pwa>/chunk-Y6F7GPPS.js": "963a7024f5ab371259fbe336e51d19bd0320a02d",
-    "/<ghibli-pwa>/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
-    "/<ghibli-pwa>/index.html": "377c8a3b5508814961ba5f98fbace654a46a436d",
-    "/<ghibli-pwa>/main-KTHHFDH5.js": "0ba3a0c7394032917ebd1a59104ec3dbb8f33eb6",
-    "/<ghibli-pwa>/manifest.webmanifest": "ca9c5b4ada300fb20720b178f50205e872c6b77a",
-    "/<ghibli-pwa>/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
-    "/<ghibli-pwa>/styles-RSAQMOR5.css": "571732b9816b033684ccda6c5cd61da22fd3b43d"
+    "/ghibli-pwa/assets/icons/icon-128x128.png": "f912963bdc6d5a38d8f1dd0afbaab2ce8d657acb",
+    "/ghibli-pwa/assets/icons/icon-144x144.png": "b155fd5f2fd5d2ea7760721063003c4cd95fd783",
+    "/ghibli-pwa/assets/icons/icon-152x152.png": "eae6e0f0c8afb8aaae339e2a569b43e9238e5e6c",
+    "/ghibli-pwa/assets/icons/icon-192x192.png": "15c4180454633880d98674aa7394656196c91584",
+    "/ghibli-pwa/assets/icons/icon-384x384.png": "94a915751ef6c9282df9aea405ad679230631814",
+    "/ghibli-pwa/assets/icons/icon-512x512.png": "1de182f76f7329dfa8f9fcdd1fdcdd695bea6a99",
+    "/ghibli-pwa/assets/icons/icon-72x72.png": "aa88a6096bd973be7f6d7a5489bfa6bc2463f8c4",
+    "/ghibli-pwa/assets/icons/icon-96x96.png": "7fb8f59c30ce2ff12c700321a0b39e14b3dc8f95",
+    "/ghibli-pwa/chunk-3526WXYC.js": "8b7cd042b6ebeacd036372cdd304a2e371c2f296",
+    "/ghibli-pwa/chunk-P6KH62FR.js": "f70cd2cdc893450c5f4504db081bce8353a91d82",
+    "/ghibli-pwa/chunk-SYJBRUZI.js": "3f93decdad7b583a8a2f6e27940566fa92338959",
+    "/ghibli-pwa/chunk-TPSHWTK3.js": "27ce6727bcd0b1a7df856121eb68cca02514987b",
+    "/ghibli-pwa/chunk-XAZLOLJU.js": "b74f9f7c9c89d3e0833edcdc0bc0106497008129",
+    "/ghibli-pwa/chunk-XV3EKYM5.js": "0870908ba6e9e149f29fbe3f67bc4e5fdb0cdcf6",
+    "/ghibli-pwa/chunk-Y6F7GPPS.js": "963a7024f5ab371259fbe336e51d19bd0320a02d",
+    "/ghibli-pwa/favicon.ico": "9c39f434fe1261f68c5e3eefdf734630d99c5670",
+    "/ghibli-pwa/index.html": "182b562837715f8ec7f6f31f69feb756e896051c",
+    "/ghibli-pwa/main-KTHHFDH5.js": "0ba3a0c7394032917ebd1a59104ec3dbb8f33eb6",
+    "/ghibli-pwa/manifest.webmanifest": "ca9c5b4ada300fb20720b178f50205e872c6b77a",
+    "/ghibli-pwa/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
+    "/ghibli-pwa/styles-RSAQMOR5.css": "571732b9816b033684ccda6c5cd61da22fd3b43d"
   },
   "navigationUrls": [
     {
