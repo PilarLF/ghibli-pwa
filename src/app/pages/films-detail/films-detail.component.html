@@ -1,0 +1,33 @@
+<div class="detail-container" @fadeIn>
+  @if (film) {
+    <!-- Cabecera con título y botón back -->
+    <div class="header">
+      <h2>{{ film.title }}</h2>
+      <button mat-raised-button color="primary" (click)="goBack()">Back</button>
+    </div>
+
+    <!-- Imagen -->
+    <img [src]="film.image" [alt]="film.title" class="film-image" />
+
+    <!-- Botón para mostrar detalles -->
+    <button mat-stroked-button color="accent" (click)="showDetails = !showDetails">
+      {{ showDetails ? 'Hide details' : 'Show all details' }}
+    </button>
+
+    <!-- Expansion panel con detalles -->
+    @if (showDetails) {
+      <mat-expansion-panel expanded>
+        <mat-expansion-panel-header>
+          <mat-panel-title>Detalles de la película</mat-panel-title>
+        </mat-expansion-panel-header>
+
+        <p><strong>Director:</strong> {{ film.director }}</p>
+        <p><strong>Producer:</strong> {{ film.producer }}</p>
+        <p><strong>Release date:</strong> {{ film.release_date }}</p>
+        <p><strong>Running time:</strong> {{ film.running_time }} min</p>
+        <p><strong>Score:</strong> {{ film.rt_score }}</p>
+        <p><strong>Description:</strong> {{ film.description }}</p>
+      </mat-expansion-panel>
+    }
+  }
+</div>
